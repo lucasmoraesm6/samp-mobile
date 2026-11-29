@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">SAMP</string>
+    <string name="app_name">VALQUÍRIA RP</string>
     <string name="hello_blank_fragment">Hello blank fragment</string>
     <string name="camera">123</string>
     <string name="recyclerview">123</string>
@@ -8,7 +8,7 @@
     <string name="settings">Settings</string>
     <string name="support">Support</string>
     <string name="home">Home</string>
-    <string name="app_title">SAMP</string>
+    <string name="app_title">VALQUÍRIA RP</string>
     <string name="mobile">Mobile</string>
     <string name="add_server">Add Server</string>
     <string name="host_port">host:port</string>
