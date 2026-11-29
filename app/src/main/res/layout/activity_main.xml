@@ -56,7 +56,7 @@
                     android:clipToOutline="true"
                     android:contentDescription="@string/app_name"
                     android:scaleType="centerCrop"
-                    android:src="@drawable/brand_art" />
+                    android:src="@drawable/valquiria_brand" />
 
                 <LinearLayout
                     android:id="@+id/nav_servers"
