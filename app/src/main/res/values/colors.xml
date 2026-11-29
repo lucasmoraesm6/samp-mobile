@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="colorAccent">#ffffff</color>
-    <color name="colorBackground">#ff7493e1</color>
-    <color name="colorPrimary">#ff7493e1</color>
-    <color name="colorPrimaryDark">#183174</color>
+    <color name="colorBackground">#FF8B5CF6</color>
+    <color name="colorPrimary">#FF8B5CF6</color>
+    <color name="colorPrimaryDark">#3B1B68</color>
     <color name="colorTabBackground">#ff000000</color>
     <color name="colorTabSelected">#ff000000</color>
     <color name="colorTextDisabled">#7fffffff</color>
@@ -11,19 +11,19 @@
     <color name="colorTextMedium">#beffffff</color>
 
     <!--    md3     -->
-    <color name="seed">#2196F3</color>
-    <color name="md_theme_light_primary">#0061A4</color>
+    <color name="seed">#8B5CF6</color>
+    <color name="md_theme_light_primary">#7C3AED</color>
     <color name="md_theme_light_onPrimary">#FFFFFF</color>
-    <color name="md_theme_light_primaryContainer">#D1E4FF</color>
-    <color name="md_theme_light_onPrimaryContainer">#001D36</color>
-    <color name="md_theme_light_secondary">#535F70</color>
+    <color name="md_theme_light_primaryContainer">#E9D5FF</color>
+    <color name="md_theme_light_onPrimaryContainer">#241039</color>
+    <color name="md_theme_light_secondary">#A7A9B4</color>
     <color name="md_theme_light_onSecondary">#FFFFFF</color>
-    <color name="md_theme_light_secondaryContainer">#D7E3F7</color>
-    <color name="md_theme_light_onSecondaryContainer">#101C2B</color>
-    <color name="md_theme_light_tertiary">#6B5778</color>
+    <color name="md_theme_light_secondaryContainer">#E5E7EB</color>
+    <color name="md_theme_light_onSecondaryContainer">#17151D</color>
+    <color name="md_theme_light_tertiary">#A78BFA</color>
     <color name="md_theme_light_onTertiary">#FFFFFF</color>
-    <color name="md_theme_light_tertiaryContainer">#F2DAFF</color>
-    <color name="md_theme_light_onTertiaryContainer">#251431</color>
+    <color name="md_theme_light_tertiaryContainer">#DDD6FE</color>
+    <color name="md_theme_light_onTertiaryContainer">#21152D</color>
     <color name="md_theme_light_error">#BA1A1A</color>
     <color name="md_theme_light_errorContainer">#FFDAD6</color>
     <color name="md_theme_light_onError">#FFFFFF</color>
@@ -37,22 +37,22 @@
     <color name="md_theme_light_outline">#73777F</color>
     <color name="md_theme_light_inverseOnSurface">#F1F0F4</color>
     <color name="md_theme_light_inverseSurface">#2F3033</color>
-    <color name="md_theme_light_inversePrimary">#9ECAFF</color>
+    <color name="md_theme_light_inversePrimary">#C4B5FD</color>
     <color name="md_theme_light_shadow">#000000</color>
-    <color name="md_theme_light_surfaceTint">#0061A4</color>
-    <color name="md_theme_light_surfaceTintColor">#0061A4</color>
-    <color name="md_theme_dark_primary">#9ECAFF</color>
-    <color name="md_theme_dark_onPrimary">#003258</color>
-    <color name="md_theme_dark_primaryContainer">#00497D</color>
-    <color name="md_theme_dark_onPrimaryContainer">#D1E4FF</color>
-    <color name="md_theme_dark_secondary">#BBC7DB</color>
-    <color name="md_theme_dark_onSecondary">#253140</color>
-    <color name="md_theme_dark_secondaryContainer">#3B4858</color>
-    <color name="md_theme_dark_onSecondaryContainer">#D7E3F7</color>
-    <color name="md_theme_dark_tertiary">#D6BEE4</color>
-    <color name="md_theme_dark_onTertiary">#3B2948</color>
-    <color name="md_theme_dark_tertiaryContainer">#523F5F</color>
-    <color name="md_theme_dark_onTertiaryContainer">#F2DAFF</color>
+    <color name="md_theme_light_surfaceTint">#7C3AED</color>
+    <color name="md_theme_light_surfaceTintColor">#7C3AED</color>
+    <color name="md_theme_dark_primary">#C4B5FD</color>
+    <color name="md_theme_dark_onPrimary">#241039</color>
+    <color name="md_theme_dark_primaryContainer">#5B21B6</color>
+    <color name="md_theme_dark_onPrimaryContainer">#E9D5FF</color>
+    <color name="md_theme_dark_secondary">#C4C6CE</color>
+    <color name="md_theme_dark_onSecondary">#202027</color>
+    <color name="md_theme_dark_secondaryContainer">#35313E</color>
+    <color name="md_theme_dark_onSecondaryContainer">#E5E7EB</color>
+    <color name="md_theme_dark_tertiary">#D8B4FE</color>
+    <color name="md_theme_dark_onTertiary">#2B173D</color>
+    <color name="md_theme_dark_tertiaryContainer">#49345F</color>
+    <color name="md_theme_dark_onTertiaryContainer">#DDD6FE</color>
     <color name="md_theme_dark_error">#FFB4AB</color>
     <color name="md_theme_dark_errorContainer">#93000A</color>
     <color name="md_theme_dark_onError">#690005</color>
@@ -66,10 +66,10 @@
     <color name="md_theme_dark_outline">#8D9199</color>
     <color name="md_theme_dark_inverseOnSurface">#1A1C1E</color>
     <color name="md_theme_dark_inverseSurface">#E2E2E6</color>
-    <color name="md_theme_dark_inversePrimary">#0061A4</color>
+    <color name="md_theme_dark_inversePrimary">#7C3AED</color>
     <color name="md_theme_dark_shadow">#000000</color>
-    <color name="md_theme_dark_surfaceTint">#9ECAFF</color>
-    <color name="md_theme_dark_surfaceTintColor">#9ECAFF</color>
+    <color name="md_theme_dark_surfaceTint">#C4B5FD</color>
+    <color name="md_theme_dark_surfaceTintColor">#C4B5FD</color>
 
     <color name="md3_navigationbar_night">#1D2B2E</color>
     <color name="md3_navigationbar_light">#E6F0F0</color>
@@ -85,40 +85,40 @@
     <color name="white">#FFFFFFFF</color>
     <color name="grey">#b8b8b8</color>
 
-    <color name="home">#121212</color>
-    <color name="play">#121212</color>
-    <color name="settings">#121212</color>
-    <color name="support">#121212</color>
+    <color name="home">#100D16</color>
+    <color name="play">#100D16</color>
+    <color name="settings">#100D16</color>
+    <color name="support">#100D16</color>
 
     <color name="dialog_color_1">#8a8a8a</color>
-    <color name="backgroundColor">#121212</color>
+    <color name="backgroundColor">#100D16</color>
 
     <!-- launcher palette -->
-    <color name="ic_launcher_bg">#0C0D10</color>
-    <color name="launcher_bg">#070608</color>
-    <color name="launcher_surface">#17161A</color>
-    <color name="launcher_surface_2">#232227</color>
-    <color name="launcher_stroke">#1AFFFFFF</color>
-    <color name="launcher_accent">#F2B32C</color>
-    <color name="launcher_accent_dim">#29F2B32C</color>
-    <color name="launcher_on_accent">#15110A</color>
-    <color name="launcher_text">#F4F2EE</color>
-    <color name="launcher_text_dim">#A09C96</color>
-    <color name="launcher_gold">#F2B32C</color>
-    <color name="launcher_danger">#F0555A</color>
+    <color name="ic_launcher_bg">#09080D</color>
+    <color name="launcher_bg">#08070C</color>
+    <color name="launcher_surface">#17141F</color>
+    <color name="launcher_surface_2">#24202D</color>
+    <color name="launcher_stroke">#24D9C7FF</color>
+    <color name="launcher_accent">#9B6DFF</color>
+    <color name="launcher_accent_dim">#339B6DFF</color>
+    <color name="launcher_on_accent">#FFFFFF</color>
+    <color name="launcher_text">#F4F3F8</color>
+    <color name="launcher_text_dim">#A9A7B2</color>
+    <color name="launcher_gold">#9B6DFF</color>
+    <color name="launcher_danger">#F06B86</color>
 
     <!-- launcher glass layers (drawn over the sunset backdrop) -->
-    <color name="ui_glass">#A8090A0D</color>
-    <color name="ui_backdrop_scrim">#59000000</color>
-    <color name="ui_glass_strong">#C7090809</color>
-    <color name="ui_glass_hi">#14FFFFFF</color>
-    <color name="ui_inset">#47000000</color>
+    <color name="ui_glass">#B20B0912</color>
+    <color name="ui_backdrop_scrim">#70000000</color>
+    <color name="ui_glass_strong">#D00B0912</color>
+    <color name="ui_glass_hi">#1FFFFFFF</color>
+    <color name="ui_inset">#52000000</color>
     <color name="ui_hairline">#16FFFFFF</color>
-    <color name="ui_text_faint">#6E6A65</color>
-    <color name="ui_good">#4CD080</color>
-    <color name="ui_warn">#FFA94D</color>
-    <color name="ui_bad">#F0555A</color>
+    <color name="ui_text_faint">#77717F</color>
+    <color name="ui_good">#4CD99A</color>
+    <color name="ui_warn">#FFC16B</color>
+    <color name="ui_bad">#F06B86</color>
 
-    <color name="security">#121212</color>
+    <color name="security">#100D16</color>
     <color name="faq">#b8b8b8</color>
 </resources>
