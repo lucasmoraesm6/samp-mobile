@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">SAMP</string>
+    <string name="app_name">VALQUÍRIA RP</string>
 
     <string name="hello_blank_fragment">Hello blank fragment</string>
     <string name="camera">123</string>
@@ -8,7 +8,7 @@
     <string name="settings">设置</string>
     <string name="support">支持</string>
     <string name="home">首页</string>
-    <string name="app_title">SAMP</string>
+    <string name="app_title">VALQUÍRIA RP</string>
     <string name="mobile">Mobile</string>
     <string name="add_server">添加服务器</string>
     <string name="host_port">主机:端口</string>
@@ -133,7 +133,7 @@
     <string name="link_label">链接</string>
     <string name="add_to_favorites">添加至收藏夹</string>
     <string name="removed_from_favorites">已从收藏夹移除</string>
-    <string name="launcher_title">圣安地列斯多人联机</string>
+    <string name="launcher_title">VALQUÍRIA RP</string>
     <string name="tab_settings">设置</string>
     <string name="tab_more">更多</string>
     <string name="column_score">分数</string>
