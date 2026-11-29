@@ -34,8 +34,8 @@ import java.util.List;
 
 public class LauncherThemeManager {
     public static final String PREF_HUE = "launcher_theme_hue";
-    public static final int DEFAULT_HUE = 38; // Classic GTA/SAMP Gold (#F2B32C)
-    public static final int XML_DEFAULT_ACCENT = 0xFFF2B32C;
+    public static final int DEFAULT_HUE = 270; // VALQUÍRIA RP violet
+    public static final int XML_DEFAULT_ACCENT = 0xFF8B5CF6;
 
     private static final int TAG_THEME_ROLE = R.id.tag_theme_role;
     private static final String ROLE_ACCENT_TEXT = "role_accent_text";
